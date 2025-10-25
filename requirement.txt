@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+nltk
+pillow
+pytesseract
+opencv-python
+joblib
+customtkinter
